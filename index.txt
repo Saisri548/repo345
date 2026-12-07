@@ -1,0 +1,6 @@
+What is a Proxy?
+A Proxy Server is an intermediate server that acts as a middleman between a client and another server.
+Instead of your computer directly communicating with a website, your request first goes to the proxy server. The proxy forwards your request to the destination server and returns the response to you.
+Think of it like this:
+Imagine you want to receive a document from someone, but you don't contact that person directly. You ask an intermediate person to collect the document and deliver it to you.
+That intermediate person is the proxy.
